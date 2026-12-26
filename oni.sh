@@ -4,7 +4,7 @@ pasta="${2:-.}"
 hoje=$(date +%F)
 
 perguntar() { read -rp "$1 [s/N] " r; [[ "$r" == [sSyY] ]]; }
-entrar() { echo "ENTRAR:$(realpath "$1")"; }l
+entrar() { echo "ENTRAR:$(realpath "$1")"; }
 if [[ "$cmd" == "--instalar" ]]; then
     rc="$HOME/.bashrc"
     [[ "$SHELL" == *zsh ]] && rc="$HOME/.zshrc"
